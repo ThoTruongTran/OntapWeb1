@@ -1,0 +1,77 @@
+/* ===================== */
+/* RESPONSIVE TABLET */
+/* ===================== */
+@media (max-width: 1024px) {
+  .xmas-cookie {
+    flex-wrap: wrap;
+  }
+
+  .xmas-cookie .img-fortune {
+    width: 45%;
+  }
+
+  .second-body {
+    flex-direction: column;
+  }
+
+  .second-body .main-second-body,
+  .second-body aside {
+    width: 100%;
+  }
+
+  .second-body .main-second-body .btn-xt {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+}
+
+/* ===================== */
+/* RESPONSIVE MOBILE */
+/* ===================== */
+@media (max-width: 768px) {
+  /* Header */
+  .header .main-header {
+    flex-direction: column;
+  }
+
+  .header h1 {
+    font-size: 22px;
+  }
+
+  /* Menu */
+  .first-body {
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .first-body a {
+    padding: 10px;
+    margin: 0;
+  }
+
+  /* Image banner */
+  .xmas-cookie .img-fortune {
+    width: 100%;
+  }
+
+  /* Bread menu */
+  .second-body .main-second-body .menu-img {
+    width: 90%;
+  }
+
+  .second-body .grid {
+    margin-right: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Form */
+  .second-body .form-respon {
+    width: 90%;
+  }
+
+  .second-body aside p {
+    font-size: 24px;
+  }
+}
